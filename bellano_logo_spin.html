@@ -22,13 +22,15 @@
   :root { --bg: #e8e6e0; --ink: #181818; }
   html, body { margin: 0; height: 100%; background: var(--bg); }
   body { display: grid; place-items: center; overflow: hidden; }
-  svg { width: 100vw; height: 100vh; display: block; }
+  /* logo at 65 % of the earlier size, same proportions as the 16:9 / 9:16 videos */
+  svg { height: 49.4vh; width: auto; display: block; }
+  @media (max-aspect-ratio: 1/1) { svg { width: 44.6vw; height: auto; } }
   .ink { stroke: var(--ink); fill: none; stroke-width: 3.6; stroke-linecap: round; stroke-linejoin: round; }
   .txt { fill: var(--ink); }
 </style>
 </head>
 <body>
-<svg id="logo" viewBox="20 0 545 584" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bellano">
+<svg id="logo" viewBox="53.5 18.5 478 529" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bellano">
   <g id="frame">
     <rect class="ink" x="56" y="21" width="473" height="336" stroke-width="4.2" stroke-linecap="butt" stroke-linejoin="miter"/>
     <text class="txt" x="62" y="470" font-family="'Archivo Black','Arial Black',sans-serif" font-size="88"
