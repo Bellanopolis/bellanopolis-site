@@ -11,3 +11,14 @@ Site statique publié avec GitHub Pages.
 - `mentions-legales.html`, `politique-de-confidentialite.html`, `cgv.html` : pages légales, liées depuis le pied de page
 
 Toutes les pages portent `noindex, nofollow` tant que le site n'est pas lancé officiellement.
+
+## Langues
+
+Chaque page existe en deux fichiers HTML statiques, avec le texte écrit directement dans le HTML (lisible par Google et les IA sans JavaScript) :
+
+- `page.html` : version française
+- `page-en.html` : version anglaise
+
+Le sélecteur FR / EN mène d'un fichier à l'autre et mémorise le choix (`localStorage` `bl-lang`). Un petit script en tête de page renvoie vers l'autre langue si le visiteur l'a choisie auparavant, ou si l'adresse contient `?lang=fr` / `?lang=en`. Dans les pages anglaises, les liens internes pointent vers les fichiers `-en.html`.
+
+Pour modifier un texte, il faut donc modifier les deux fichiers.
